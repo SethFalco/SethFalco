@@ -13,8 +13,8 @@ Most of what I do is contributed to Open Source projects, ideally free from cost
 
 ## Personal Projects
 
-All of my personal projects are maintained on either [Codeberg](https://codeberg.org/SethFalco) 🇩🇪 or my [self-hosted Forgejo instance](https://git.falco.fun/explore/repos). I only use [GitLab](https://gitlab.com/SethFalco) and [GitHub](https://github.com/SethFalco) to contribute to Open Source and to maintain software that was already on them before.
+All of my personal projects are maintained on my [self-hosted Forgejo instance](https://git.falco.fun/explore/repos). I use other forges like [Codeberg](https://codeberg.org/SethFalco) 🇩🇪, [GitLab](https://gitlab.com/SethFalco), and [GitHub](https://github.com/SethFalco) to contribute to Open Source and to maintain software that was already on them before.
 
 ## Generative AI Policy
 
-You can find [my Generative AI Policy](https://git.falco.fun/ai) on my self-hosted Forgejo instance. I do not generate projects, however to avoid muddiness or disputes with public forges, I maintain projects related to generative AI on my own instance.
+You can find [my Generative AI Policy](https://git.falco.fun/ai) on my self-hosted Forgejo instance. I don't generate projects, however to avoid muddiness or disputes with public forges, I maintain projects related to generative AI on my own instance.
